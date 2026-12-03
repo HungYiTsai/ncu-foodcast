@@ -286,10 +286,10 @@ ncu-foodcast/
 
 | 組員 | GitHub 帳號 | 負責項目 |
 |---|---|---|
-| 蔡泓毅（組長） | [HungYiTsai](https://github.com/HungYiTsai) | 專案骨架、網頁介面、初版自動化測試、建立 GitHub repo、整合組員提交的檔案 |
+| 蔡泓毅 | [HungYiTsai](https://github.com/HungYiTsai) | 專案骨架、網頁介面、初版自動化測試、建立 GitHub repo、整合組員提交的檔案 |
 | 周品逸 | [PinYiChou](https://github.com/PinYiChou) | 超參數調整（時間序列交叉驗證）、上傳真實資料頁、7 天備餐計畫、預測原因解釋、擴充功能測試、Demo 腳本與 Q&A 題庫 |
 | 洪誠駿 | [s112302050-cmyk](https://github.com/s112302050-cmyk) | 成效報告頁（省下金額、減碳、最省錢的服務水準）、模型分析頁的錯誤分析 |
-| 楊晨佑 | [youchen-design](https://github.com/youchen-design) | 資料探索 Notebook、建模與評估 Notebook、README 與套件清單的 Notebook 說明 |
+| 楊晨佑（組長） | [youchen-design](https://github.com/youchen-design) | 資料探索 Notebook、建模與評估 Notebook、README 與套件清單的 Notebook 說明 |
 | 許允誠 | [asianman940121-crypto](https://github.com/asianman940121-crypto) | 學生排隊狀況回報功能；原因解釋、成效換算、錯誤分析與回報功能的自動化測試；README 與 Q&A 題庫補充 |
 
 **協作方式**
