@@ -1,7 +1,7 @@
 # 🍱 惜食預報 FoodCast：AI 學餐人潮與剩食預測系統
 
 > **Microsoft × NCU AI Innovation Demo Day｜AI for Better Campus & Life**
-> 機器學習概論 期末專題｜第 ＿ 組
+> 機器學習概論 期末專題｜第 1 組
 
 用機器學習預測學餐**每 30 分鐘的人潮**與**每個品項的需求量**：
 
@@ -284,13 +284,18 @@ ncu-foodcast/
 
 ## 11. 團隊分工
 
-| 組員 | 學號 | 負責項目 |
+| 組員 | GitHub 帳號 | 負責項目 |
 |---|---|---|
-| ＿＿＿（組長） | ＿＿＿ | 專案管理、資料模擬與行事曆規則 |
-| ＿＿＿ | ＿＿＿ | 模型訓練與評估 |
-| ＿＿＿ | ＿＿＿ | Streamlit 介面 |
-| ＿＿＿ | ＿＿＿ | AI 助理與測試 |
-| ＿＿＿ | ＿＿＿ | 簡報、README、AI 協作報告 |
+| 蔡泓毅（組長） | [HungYiTsai](https://github.com/HungYiTsai) | 專案骨架、網頁介面、初版自動化測試、建立 GitHub repo、整合組員提交的檔案 |
+| 周品逸 | [PinYiChou](https://github.com/PinYiChou) | 超參數調整（時間序列交叉驗證）、上傳真實資料頁、7 天備餐計畫、預測原因解釋、擴充功能測試、Demo 腳本與 Q&A 題庫 |
+| 洪誠駿 | [s112302050-cmyk](https://github.com/s112302050-cmyk) | 成效報告頁（省下金額、減碳、最省錢的服務水準）、模型分析頁的錯誤分析 |
+| 楊晨佑 | [youchen-design](https://github.com/youchen-design) | 資料探索 Notebook、建模與評估 Notebook、README 與套件清單的 Notebook 說明 |
+| 許允誠 | [asianman940121-crypto](https://github.com/asianman940121-crypto) | 學生排隊狀況回報功能；原因解釋、成效換算、錯誤分析與回報功能的自動化測試；README 與 Q&A 題庫補充 |
+
+**協作方式**
+- **版本控制**：每位組員用自己的 GitHub 帳號分批提交，commit 訊息標明 feat（新功能）／test（測試）／docs（文件）。各人的提交紀錄可在 GitHub 的 Insights → Contributors 查看。
+- **提交前檢查**：在 GitHub Desktop 檢查每個變更的檔案，確認沒有覆蓋別人的程式，並執行 `python -m pytest -q` 確認測試通過。
+- **AI 協作**：開發過程與 Claude 協作，使用方式、採納與修正的案例詳見 AI 協作歷程報告。
 
 ---
 本專題為課程作業與競賽作品。模擬資料與行事曆為簡化假設，不代表國立中央大學官方資料。
